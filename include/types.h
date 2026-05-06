@@ -1,0 +1,11 @@
+#pragma
+
+enum class Note {
+    DO = 262,
+    RE = 294,
+    MI = 330,
+    FA = 349,
+    SOL = 392,
+    LA = 440,
+    SI = 494
+};
